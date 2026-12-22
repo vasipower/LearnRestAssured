@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-11-23T21:22:52 IST" name="Suite" finished-at="2026-11-23T21:22:53 IST" duration-ms="1103">
+    <groups>
+    </groups>
+    <test started-at="2026-11-23T21:22:52 IST" name="Test" finished-at="2026-11-23T21:22:53 IST" duration-ms="1103">
+      <class name="Framework.jsonplaceholderTests">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:Framework.jsonplaceholderTests@73cd37c0]" started-at="2026-11-23T21:22:52 IST" name="setUp" finished-at="2026-11-23T21:22:52 IST" duration-ms="145" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="getMethodAPI()[pri:0, instance:Framework.jsonplaceholderTests@73cd37c0]" started-at="2026-11-23T21:22:52 IST" name="getMethodAPI" finished-at="2026-11-23T21:22:52 IST" duration-ms="578" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getMethodAPI -->
+        <test-method signature="PostAPIValidation()[pri:0, instance:Framework.jsonplaceholderTests@73cd37c0]" started-at="2026-11-23T21:22:52 IST" name="PostAPIValidation" finished-at="2026-11-23T21:22:53 IST" depends-on-methods="Framework.jsonplaceholderTests.getMethodAPI" duration-ms="339" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- PostAPIValidation -->
+      </class> <!-- Framework.jsonplaceholderTests -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>

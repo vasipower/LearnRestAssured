@@ -1,0 +1,13 @@
+PostMethod.class
+Pojoclass.class
+Framework/jsonplaceholderTests.class
+Framework/BaseTest.class
+GetMethod.class
+DeleteAPI.class
+PutMethodUsingInputFile.class
+POSTAPIuisngPojoclass.class
+PatchAPI.class
+PassingThesessionToOtherAPI.class
+PutMethod.class
+NestedResonseJson.class
+Framework/AllureListner.class
